@@ -1,0 +1,38 @@
+# Python virtual environment
+venv/
+.env/
+
+# Environment variables
+.env
+
+# ChromaDB (vector database storage)
+data/chroma_db/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Build / dist
+build/
+dist/
+*.egg-info/
+
+# Coverage
+.coverage
+htmlcov/
